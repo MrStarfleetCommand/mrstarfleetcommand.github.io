@@ -68,4 +68,4 @@ function htmlAttributes(...allowList){
 	return `((?: *(?:${allowList.join('|')})(?: *= *".*?")?)*)`;
 }
 
-export {txtToHtml, htmlToTxt, fetchSourceText};
+export {fetchSourceText, htmlToTxt, txtToHtml};
