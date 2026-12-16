@@ -1,4 +1,4 @@
-import {txtToHtml, htmlToTxt, fetchSourceText} from '/parser.js';
+import {fetchSourceText, txtToHtml} from '/parser.js';
 (async () => {
 	const heading = document.createElement('h1');
 	const parserOutput = document.createElement('div');
